@@ -1,6 +1,6 @@
 #!/bin/bash
 ENV="DEBUG"
-TESTER=$(ps aux | grep "$ENV" | awk -F'--config-file=' '{print $1}' | sed -n 's#.* \(/software/.*\.par\).*#\1#p | sort -u')
+TESTER=$(ps aux | grep "$ENV" | awk -F'--config-file=' '{print $1}' | sed -n 's#.* \(/software/.*\.par\).*#\1#p' | sort -u)
 CONFIG_FILE=$(ps aux | grep "$ENV" | grep -v "rma" | awk -F'--config-file=' '{print $2}' | awk -F'--env' '{print $1}')
 
 
