@@ -4,3 +4,7 @@ cd ~/rranganathan_tmp/; sudo ./ledfix_tla_functional_tester.par --config-file=/v
 
 # Burn In
 cd ~/rranganathan+tmp; ./extended_temp_cycle_burn_in_supervisor_tester.par  --config-file=/var/run/testers/ybr3_burn_in_supervisor_tester/debug/f5796a30c7386cb7f1886b577f22568589015b30.yaml --env=DEV
+
+
+
+cd ~/rranganathan_tmp; sudo ./eyeplushsdlcheck_base_functional_tester.par --config-file=/var/run/testers/ybr3_base_functional/prod/291aaa275e93ac4ef86f1662832646143a06d515.yaml --env=debug --operator=eyehsdl_debug
