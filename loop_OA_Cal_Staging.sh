@@ -28,7 +28,7 @@ do
     sudo $TESTER \
     --operator=mirandaricardo_automated \
     --config-file=$CONFIG_FILE \
-    --env=$ENV
+    --env=$ENV \
     --dut-serial=$DUT_SERIAL_ID
 done
 
