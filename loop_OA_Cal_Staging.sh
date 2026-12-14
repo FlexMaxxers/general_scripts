@@ -6,13 +6,13 @@ CONFIG_FILE=$(ps aux | grep "$ENV" | grep -v "rma" | awk -F'--config-file=' '{pr
 # requires the number of loops 
 
 if [ -z "$1" ]; then
-    echo "Usage: $0 <number_of_loops>"
+    echo "Usage: $0 <number_of_loops> <DUT_SERIAL_ID>"
     exit 1
 fi
 
 # requires the DUT-serial id
 
-if [ "$2"]; then
+if [ -z "$2"]; then
     echo "Usage $0 $1 <DUT_SERIAL_ID>"
     exit 1
 fi
